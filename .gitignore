@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# IDE specific files
+.vscode/
+.idea/
+
+# macOS folder attributes
+.DS_Store
+
+# Debug files
+*.pid
+*.seed
+
+# Coverage directory
+coverage/
+
+# Build files
+dist/
+build/
+
+# Cache
+.cache
